@@ -1,0 +1,146 @@
+/* Custom overrides for react-big-calendar to fit the Dark SaaS Glassmorphism Theme */
+
+.calendar-glass-container .rbc-calendar {
+  font-family: 'Inter', sans-serif;
+  color: #a1a1aa; /* dark-400 */
+}
+
+/* Header Cells (Mon, Tue, Wed...) */
+.calendar-glass-container .rbc-header {
+  padding: 12px 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  color: #d4d4d8; /* dark-300 */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Month Grid Cells */
+.calendar-glass-container .rbc-month-view {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.calendar-glass-container .rbc-day-bg {
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background-color 0.2s ease;
+}
+
+.calendar-glass-container .rbc-day-bg:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.calendar-glass-container .rbc-month-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Date Numbers */
+.calendar-glass-container .rbc-date-cell {
+  padding: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.calendar-glass-container .rbc-off-range-bg {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.calendar-glass-container .rbc-off-range .rbc-date-cell {
+  color: #52525b; /* dark-500 */
+}
+
+/* Today Highlight */
+.calendar-glass-container .rbc-today {
+  background-color: rgba(99, 102, 241, 0.05); /* indigo tint */
+}
+
+/* Events */
+.calendar-glass-container .rbc-event {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calendar-glass-container .rbc-event:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+}
+
+/* Show More Link */
+.calendar-glass-container .rbc-show-more {
+  color: #818cf8; /* indigo-400 */
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* Toolbar (Buttons: Today, Back, Next, Month, Week...) */
+.calendar-glass-container .rbc-toolbar {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calendar-glass-container .rbc-toolbar button {
+  color: #e4e4e7;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: none;
+}
+
+.calendar-glass-container .rbc-toolbar button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.calendar-glass-container .rbc-toolbar button:active,
+.calendar-glass-container .rbc-toolbar button.rbc-active {
+  background: rgba(99, 102, 241, 0.2);
+  border-color: rgba(99, 102, 241, 0.5);
+  color: #818cf8;
+  box-shadow: none;
+}
+
+.calendar-glass-container .rbc-toolbar .rbc-toolbar-label {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Time Grid (Week/Day Views) */
+.calendar-glass-container .rbc-time-view {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.calendar-glass-container .rbc-time-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.calendar-glass-container .rbc-time-content {
+  border-top: none;
+}
+
+.calendar-glass-container .rbc-timeslot-group {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.calendar-glass-container .rbc-day-slot .rbc-time-slot {
+  border-top: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.calendar-glass-container .rbc-time-gutter .rbc-timeslot-group {
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
